@@ -48,25 +48,17 @@ A solução foi implementada em Python, atendendo aos requisitos da disciplina:
 
 
 
-\## 3. Estrutura do projeto
-
+## 3. Estrutura do projeto
 ```text
-
-rotas\_ai/
-
+rotas_ai/
 ├─ data/
-
 │  └─ points.csv           # pontos de exemplo (DEPOT + entregas)
-
 ├─ outputs/
-
 │  ├─ rotas.json           # rotas por cluster (ordem das paradas e tempo)
-
-│  ├─ rotas\_resumo.csv     # resumo por rota (cluster, tempo)
-
+│  ├─ rotas_resumo.csv     # resumo por rota (cluster, tempo)
 │  └─ rotas.png            # figura com as rotas (gerada pelo script)
-
-└─ main.py                 # código principal
+├─ main.py                 # código principal
+└─ requirements.txt        # bibliotecas necessárias
 
 
 
